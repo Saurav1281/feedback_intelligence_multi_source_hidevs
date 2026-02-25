@@ -1,0 +1,4 @@
+App Name,Google Play ID,App Store ID,User,Rating,Content,Date
+"My Password Manager","com.example.passwordmanager","123456789","John Doe",5,"Excellent app! Very secure and easy to use.","2026-02-24"
+"My Password Manager","com.example.passwordmanager","123456789","Jane Smith",2,"A bit slow on startup, needs optimization.","2026-02-23"
+"My Password Manager","com.example.passwordmanager","123456789","TechGuru",4,"Love the dark mode, but biometric login fails sometimes.","2026-02-22"
